@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choose Your Role - CoachHub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+  
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-200 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="index.html" class="flex items-center space-x-2">
+          <div class="w-8 h-8 bg-red-600 rounded-lg flex items-center justify-center">
+            <span class="text-white font-bold text-xl">C</span>
+          </div>
+          <span class="text-xl font-bold text-gray-900">CoachHub</span>
+        </a>
+        
+        <div class="flex items-center space-x-4">
+          <a href="login.html" class="text-gray-700 hover:text-gray-900 font-medium">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- Main Content -->
+  <div class="min-h-screen flex items-center justify-center pt-16 px-4">
+    <div class="max-w-4xl w-full py-12">
+      <div class="text-center mb-12">
+        <h1 class="text-4xl font-bold text-gray-900 mb-3">Join CoachHub</h1>
+        <p class="text-lg text-gray-600">Choose how you want to get started</p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+        <!-- Client Card -->
+        <a href="signup.html?type=client" class="group block">
+          <div class="bg-white rounded-2xl border-2 border-gray-200 p-8 hover:border-red-600 hover:shadow-xl transition-all">
+            <div class="w-16 h-16 bg-red-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-red-600 transition-colors">
+              <svg class="w-8 h-8 text-red-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+              </svg>
+            </div>
+            <h2 class="text-2xl font-bold text-gray-900 mb-3">I'm a Client</h2>
+            <p class="text-gray-600 mb-6">Find and book professional coaches to help you achieve your goals</p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-red-600 mr-2 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-gray-700 text-sm">Browse hundreds of coaches</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-red-600 mr-2 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-gray-700 text-sm">Book sessions instantly</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-red-600 mr-2 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-gray-700 text-sm">Track your progress</span>
+              </li>
+            </ul>
+            <div class="text-red-600 font-medium group-hover:text-red-700">
+              Get started as a client →
+            </div>
+          </div>
+        </a>
+        
+        <!-- Coach Card -->
+        <a href="signup.html?type=coach" class="group block">
+          <div class="bg-white rounded-2xl border-2 border-gray-200 p-8 hover:border-red-600 hover:shadow-xl transition-all">
+            <div class="w-16 h-16 bg-red-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-red-600 transition-colors">
+              <svg class="w-8 h-8 text-red-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+              </svg>
+            </div>
+            <h2 class="text-2xl font-bold text-gray-900 mb-3">I'm a Coach</h2>
+            <p class="text-gray-600 mb-6">Share your expertise and grow your coaching business with us</p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-red-600 mr-2 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-gray-700 text-sm">Reach thousands of clients</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-red-600 mr-2 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-gray-700 text-sm">Manage your schedule</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-red-600 mr-2 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-gray-700 text-sm">Get paid securely</span>
+              </li>
+            </ul>
+            <div class="text-red-600 font-medium group-hover:text-red-700">
+              Get started as a coach →
+            </div>
+          </div>
+        </a>
+      </div>
+      
+      <div class="text-center mt-8">
+        <p class="text-gray-600">
+          Already have an account? 
+          <a href="login.html" class="text-red-600 hover:text-red-700 font-medium">Log in</a>
+        </p>
+      </div>
+    </div>
+  </div>
+  
+</body>
+</html>

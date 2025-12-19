@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarah Martinez - Coach Profile - CoachHub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles/globals.css">
+</head>
+<body class="bg-gray-50">
+  
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-200 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="index.html" class="flex items-center space-x-2">
+          <div class="w-8 h-8 bg-red-600 rounded-lg flex items-center justify-center">
+            <span class="text-white font-bold text-xl">C</span>
+          </div>
+          <span class="text-xl font-bold text-gray-900">CoachHub</span>
+        </a>
+        
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="index.html" class="text-gray-600 hover:text-gray-900">Home</a>
+          <a href="coaches.html" class="text-gray-600 hover:text-gray-900">Find Coaches</a>
+          <a href="#" class="text-gray-600 hover:text-gray-900">How It Works</a>
+          <a href="#" class="text-gray-600 hover:text-gray-900">About</a>
+        </div>
+        
+        <div class="flex items-center space-x-4">
+          <a href="login.html" class="text-gray-700 hover:text-gray-900 font-medium">Login</a>
+          <a href="signup-select.html" class="px-6 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 font-medium">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- Profile Header -->
+  <div class="pt-24 pb-8 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <a href="coaches.html" class="inline-flex items-center text-gray-600 hover:text-gray-900 mb-6">
+        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+        </svg>
+        Back to Coaches
+      </a>
+      
+      <div class="flex flex-col md:flex-row gap-8 items-start">
+        <div class="w-32 h-32 rounded-full bg-gray-200 overflow-hidden flex-shrink-0">
+          <img src="/placeholder.svg?height=200&width=200" alt="Sarah Martinez" class="w-full h-full object-cover">
+        </div>
+        
+        <div class="flex-1">
+          <div class="flex items-start justify-between">
+            <div>
+              <h1 class="text-4xl font-bold text-gray-900 mb-2">Sarah Martinez</h1>
+              <div class="flex items-center gap-3 mb-3">
+                <div class="flex items-center gap-1">
+                  <span class="text-yellow-500 text-lg">★★★★★</span>
+                  <span class="text-gray-900 font-semibold">5.0</span>
+                  <span class="text-gray-600">(127 reviews)</span>
+                </div>
+                <span class="text-gray-400">•</span>
+                <span class="text-gray-600">12 years experience</span>
+              </div>
+              <div class="flex gap-2 mb-4">
+                <span class="px-3 py-1 bg-red-100 text-red-700 text-sm font-medium rounded-full">RUNNING</span>
+                <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm font-medium rounded-full">MARATHON</span>
+                <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm font-medium rounded-full">ENDURANCE</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <div class="text-3xl font-bold text-gray-900 mb-1">$85<span class="text-lg font-normal text-gray-600">/hour</span></div>
+              <button class="w-full px-8 py-3 bg-red-600 text-white rounded-lg hover:bg-red-700 font-semibold transition-colors">
+                Book Session
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Main Content -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div class="grid lg:grid-cols-3 gap-8">
+      
+      <!-- Left Column -->
+      <div class="lg:col-span-2 space-y-6">
+        
+        <!-- About Section -->
+        <div class="bg-white rounded-xl border border-gray-200 p-6">
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">About Me</h2>
+          <p class="text-gray-700 leading-relaxed mb-4">
+            Hi! I'm Sarah, a certified running coach with over 12 years of experience helping athletes of all levels achieve their goals. I specialize in marathon training, endurance building, and injury prevention.
+          </p>
+          <p class="text-gray-700 leading-relaxed mb-4">
+            I've completed 15 marathons myself, including Boston and New York City, and have coached over 200 runners to successful race completions. My approach combines science-based training methods with personalized attention to each athlete's unique needs and goals.
+          </p>
+          <p class="text-gray-700 leading-relaxed">
+            Whether you're training for your first 5K or aiming for a Boston qualifier, I'll create a customized training plan that fits your schedule and helps you reach your potential.
+          </p>
+        </div>
+        
+        <!-- Certifications -->
+        <div class="bg-white rounded-xl border border-gray-200 p-6">
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">Certifications & Qualifications</h2>
+          <ul class="space-y-3">
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-red-600 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">USATF Level 2 Endurance Coach</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-red-600 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">RRCA Certified Running Coach</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-red-600 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">CPR & First Aid Certified</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-red-600 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">Sports Nutrition Specialist</span>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Reviews Section -->
+        <div class="bg-white rounded-xl border border-gray-200 p-6">
+          <h2 class="text-2xl font-bold text-gray-900 mb-6">Reviews</h2>
+          
+          <!-- Review Item -->
+          <div class="pb-6 mb-6 border-b border-gray-200">
+            <div class="flex items-start justify-between mb-3">
+              <div>
+                <p class="font-semibold text-gray-900">Michael Stevens</p>
+                <div class="flex items-center gap-2 mt-1">
+                  <span class="text-yellow-500 text-sm">★★★★★</span>
+                  <span class="text-gray-500 text-sm">2 weeks ago</span>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-700 leading-relaxed">
+              Sarah helped me train for my first marathon and I couldn't be happier with the results! Her personalized training plan was challenging but achievable, and her constant support kept me motivated. I finished in 3:45 - better than I ever expected!
+            </p>
+          </div>
+          
+          <!-- Review Item -->
+          <div class="pb-6 mb-6 border-b border-gray-200">
+            <div class="flex items-start justify-between mb-3">
+              <div>
+                <p class="font-semibold text-gray-900">Jennifer Lopez</p>
+                <div class="flex items-center gap-2 mt-1">
+                  <span class="text-yellow-500 text-sm">★★★★★</span>
+                  <span class="text-gray-500 text-sm">1 month ago</span>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-700 leading-relaxed">
+              As someone who struggled with running injuries, Sarah's focus on proper form and gradual progression made all the difference. I've been injury-free for 6 months now and running faster than ever. Highly recommend!
+            </p>
+          </div>
+          
+          <!-- Review Item -->
+          <div class="pb-6">
+            <div class="flex items-start justify-between mb-3">
+              <div>
+                <p class="font-semibold text-gray-900">David Park</p>
+                <div class="flex items-center gap-2 mt-1">
+                  <span class="text-yellow-500 text-sm">★★★★★</span>
+                  <span class="text-gray-500 text-sm">2 months ago</span>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-700 leading-relaxed">
+              Sarah is knowledgeable, patient, and genuinely cares about her athletes' success. She helped me qualify for Boston with a 10-minute PR. Best coaching decision I ever made!
+            </p>
+          </div>
+          
+          <button class="w-full px-6 py-2 border-2 border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 font-medium transition-colors">
+            View All Reviews (127)
+          </button>
+        </div>
+        
+      </div>
+      
+      <!-- Right Column -->
+      <div class="space-y-6">
+        
+        <!-- Availability -->
+        <div class="bg-white rounded-xl border border-gray-200 p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">Availability</h3>
+          <div class="space-y-3">
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Monday</span>
+              <span class="text-gray-900 font-medium">6am - 8pm</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Tuesday</span>
+              <span class="text-gray-900 font-medium">6am - 8pm</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Wednesday</span>
+              <span class="text-gray-900 font-medium">6am - 8pm</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Thursday</span>
+              <span class="text-gray-900 font-medium">6am - 8pm</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Friday</span>
+              <span class="text-gray-900 font-medium">6am - 6pm</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Saturday</span>
+              <span class="text-gray-900 font-medium">8am - 12pm</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Sunday</span>
+              <span class="text-red-600 font-medium">Unavailable</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Session Types -->
+        <div class="bg-white rounded-xl border border-gray-200 p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">Session Types</h3>
+          <div class="space-y-4">
+            <div class="p-4 border border-gray-200 rounded-lg">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="font-semibold text-gray-900">1-on-1 Training</h4>
+                <span class="text-lg font-bold text-gray-900">$85</span>
+              </div>
+              <p class="text-sm text-gray-600">60 minutes of personalized coaching</p>
+            </div>
+            <div class="p-4 border border-gray-200 rounded-lg">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="font-semibold text-gray-900">Training Plan</h4>
+                <span class="text-lg font-bold text-gray-900">$200</span>
+              </div>
+              <p class="text-sm text-gray-600">Custom 12-week marathon plan</p>
+            </div>
+            <div class="p-4 border border-gray-200 rounded-lg">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="font-semibold text-gray-900">Group Session</h4>
+                <span class="text-lg font-bold text-gray-900">$45</span>
+              </div>
+              <p class="text-sm text-gray-600">90 minutes, max 6 participants</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Stats -->
+        <div class="bg-white rounded-xl border border-gray-200 p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">Stats</h3>
+          <div class="space-y-3">
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Total Clients</span>
+              <span class="text-gray-900 font-semibold">200+</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Sessions Completed</span>
+              <span class="text-gray-900 font-semibold">1,450+</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Response Time</span>
+              <span class="text-gray-900 font-semibold">< 2 hours</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700">Member Since</span>
+              <span class="text-gray-900 font-semibold">Jan 2020</span>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      
+    </div>
+  </div>
+  
+</body>
+</html>

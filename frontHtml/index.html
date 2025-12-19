@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoachHub - Find Your Perfect Sports Coach</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles/globals.css">
+</head>
+<body class="bg-white">
+  
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-200 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center space-x-2">
+          <div class="w-8 h-8 bg-red-600 rounded-lg flex items-center justify-center">
+            <span class="text-white font-bold text-xl">C</span>
+          </div>
+          <span class="text-xl font-bold text-gray-900">CoachHub</span>
+        </div>
+        
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="index.html" class="text-gray-900 font-medium">Home</a>
+          <a href="coaches.html" class="text-gray-600 hover:text-gray-900">Find Coaches</a>
+          <a href="#" class="text-gray-600 hover:text-gray-900">How It Works</a>
+          <a href="#" class="text-gray-600 hover:text-gray-900">About</a>
+        </div>
+        
+        <div class="flex items-center space-x-4">
+          <a href="login.html" class="text-gray-700 hover:text-gray-900 font-medium">Login</a>
+          <a href="signup-select.html" class="px-6 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 font-medium">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- Hero Section -->
+  <section class="pt-24 pb-20 bg-gradient-to-br from-gray-900 via-gray-800 to-red-900 text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <img src="/placeholder.svg?height=800&width=1920" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-3xl">
+        <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6 text-balance">
+          Elevate Your Game With Elite Coaches
+        </h1>
+        <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+          Connect with certified professional coaches across all disciplines. Book personalized training sessions that transform your athletic performance.
+        </p>
+        
+        <!-- Search Bar -->
+        <div class="bg-white rounded-2xl p-2 shadow-2xl flex flex-col md:flex-row gap-2">
+          <select class="flex-1 px-4 py-3 rounded-lg border border-gray-200 text-gray-900 focus:outline-none focus:ring-2 focus:ring-red-500">
+            <option>Select Sport</option>
+            <option>Running</option>
+            <option>Tennis</option>
+            <option>Swimming</option>
+            <option>Basketball</option>
+            <option>Football</option>
+            <option>Yoga</option>
+          </select>
+          <button class="px-8 py-3 bg-red-600 text-white rounded-lg hover:bg-red-700 font-medium">
+            Find Coaches
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Stats Section -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="text-center">
+          <div class="text-4xl font-bold text-red-600 mb-2">500+</div>
+          <div class="text-gray-600">Expert Coaches</div>
+        </div>
+        <div class="text-center">
+          <div class="text-4xl font-bold text-red-600 mb-2">50+</div>
+          <div class="text-gray-600">Sports Disciplines</div>
+        </div>
+        <div class="text-center">
+          <div class="text-4xl font-bold text-red-600 mb-2">10K+</div>
+          <div class="text-gray-600">Sessions Completed</div>
+        </div>
+        <div class="text-center">
+          <div class="text-4xl font-bold text-red-600 mb-2">4.9</div>
+          <div class="text-gray-600">Average Rating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Featured Coaches -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-end mb-12">
+        <div>
+          <h2 class="text-4xl font-bold text-gray-900 mb-3">Featured Coaches</h2>
+          <p class="text-gray-600 text-lg">Train with certified professionals</p>
+        </div>
+        <a href="coaches.html" class="text-red-600 font-medium hover:text-red-700">View All →</a>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Coach Card 1 -->
+        <a href="coach-profile.html" class="group block">
+          <div class="bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-xl transition-all">
+            <div class="aspect-square bg-gray-200 overflow-hidden">
+              <img src="/placeholder.svg?height=400&width=400" alt="Coach" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="px-3 py-1 bg-red-100 text-red-700 text-xs font-medium rounded-full">RUNNING</span>
+                <span class="px-3 py-1 bg-gray-100 text-gray-700 text-xs font-medium rounded-full">MARATHON</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-1">Sarah Martinez</h3>
+              <div class="flex items-center gap-1 mb-3">
+                <span class="text-yellow-500">★★★★★</span>
+                <span class="text-sm text-gray-600">(127 reviews)</span>
+              </div>
+              <p class="text-gray-600 text-sm mb-4">12 years experience • Olympic trainer</p>
+              <div class="text-lg font-bold text-gray-900">$85<span class="text-sm font-normal text-gray-600">/hour</span></div>
+            </div>
+          </div>
+        </a>
+        
+        <!-- Coach Card 2 -->
+        <div class="group block">
+          <div class="bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-xl transition-all">
+            <div class="aspect-square bg-gray-200 overflow-hidden">
+              <img src="/placeholder.svg?height=400&width=400" alt="Coach" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="px-3 py-1 bg-red-100 text-red-700 text-xs font-medium rounded-full">TENNIS</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-1">James Chen</h3>
+              <div class="flex items-center gap-1 mb-3">
+                <span class="text-yellow-500">★★★★★</span>
+                <span class="text-sm text-gray-600">(89 reviews)</span>
+              </div>
+              <p class="text-gray-600 text-sm mb-4">15 years experience • ATP certified</p>
+              <div class="text-lg font-bold text-gray-900">$95<span class="text-sm font-normal text-gray-600">/hour</span></div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Coach Card 3 -->
+        <div class="group block">
+          <div class="bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-xl transition-all">
+            <div class="aspect-square bg-gray-200 overflow-hidden">
+              <img src="/placeholder.svg?height=400&width=400" alt="Coach" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="px-3 py-1 bg-red-100 text-red-700 text-xs font-medium rounded-full">SWIMMING</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-1">Emma Wilson</h3>
+              <div class="flex items-center gap-1 mb-3">
+                <span class="text-yellow-500">★★★★★</span>
+                <span class="text-sm text-gray-600">(145 reviews)</span>
+              </div>
+              <p class="text-gray-600 text-sm mb-4">10 years experience • National champion</p>
+              <div class="text-lg font-bold text-gray-900">$80<span class="text-sm font-normal text-gray-600">/hour</span></div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Coach Card 4 -->
+        <div class="group block">
+          <div class="bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-xl transition-all">
+            <div class="aspect-square bg-gray-200 overflow-hidden">
+              <img src="/placeholder.svg?height=400&width=400" alt="Coach" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="px-3 py-1 bg-red-100 text-red-700 text-xs font-medium rounded-full">BASKETBALL</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-1">Marcus Thompson</h3>
+              <div class="flex items-center gap-1 mb-3">
+                <span class="text-yellow-500">★★★★★</span>
+                <span class="text-sm text-gray-600">(98 reviews)</span>
+              </div>
+              <p class="text-gray-600 text-sm mb-4">8 years experience • NCAA coach</p>
+              <div class="text-lg font-bold text-gray-900">$90<span class="text-sm font-normal text-gray-600">/hour</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="py-20 bg-gray-900 text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-4xl font-bold mb-6">Ready to Transform Your Performance?</h2>
+      <p class="text-xl text-gray-300 mb-8 leading-relaxed">Join thousands of athletes training with certified coaches</p>
+      <a href="signup-select.html" class="inline-block px-8 py-4 bg-red-600 text-white rounded-lg hover:bg-red-700 font-medium text-lg">
+        Get Started Today
+      </a>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="bg-white border-t border-gray-200 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center space-x-2 mb-4">
+            <div class="w-8 h-8 bg-red-600 rounded-lg flex items-center justify-center">
+              <span class="text-white font-bold text-xl">C</span>
+            </div>
+            <span class="text-xl font-bold text-gray-900">CoachHub</span>
+          </div>
+          <p class="text-gray-600 text-sm">Connecting athletes with elite coaches worldwide.</p>
+        </div>
+        
+        <div>
+          <h4 class="font-bold text-gray-900 mb-4">Platform</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li><a href="coaches.html" class="hover:text-gray-900">Find Coaches</a></li>
+            <li><a href="signup-select.html" class="hover:text-gray-900">Become a Coach</a></li>
+            <li><a href="#" class="hover:text-gray-900">How It Works</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-bold text-gray-900 mb-4">Company</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li><a href="#" class="hover:text-gray-900">About Us</a></li>
+            <li><a href="#" class="hover:text-gray-900">Contact</a></li>
+            <li><a href="#" class="hover:text-gray-900">Careers</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-bold text-gray-900 mb-4">Legal</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li><a href="#" class="hover:text-gray-900">Privacy Policy</a></li>
+            <li><a href="#" class="hover:text-gray-900">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-200 mt-8 pt-8 text-center text-sm text-gray-600">
+        <p>&copy; 2025 CoachHub. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  
+</body>
+</html>
