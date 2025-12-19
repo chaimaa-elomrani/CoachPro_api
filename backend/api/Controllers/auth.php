@@ -1,12 +1,11 @@
 <?php
-require_once 'config/db.php';
+require_once __DIR__ . '/../config/db.php';
 session_start();
 
 function isLoggedin()
 {
     return isset($_SESSION['user_id']);
 }
-
 
 function requireLogin()
 {
@@ -18,9 +17,9 @@ function requireLogin()
 
 function register(PDO $pdo)
 {
-
+    // echo '0000000000000000000000000';
     try {
-        if (isset($_SERVER['REQUEST_METHOD']) === 'POST') {
+        if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $name = $_POST['name'];
             $email = $_POST['email'];
             $password = $_POST['password'];
@@ -45,8 +44,8 @@ function register(PDO $pdo)
             $result = $stmt->execute([
                 ':name' => $name,
                 ':email' => $email,
-                'password' => $hashedPassword,
-                'role' => $role
+                ':password' => $hashedPassword,
+                ':role' => $role
             ]);
 
             if ($result) {
@@ -62,39 +61,45 @@ function register(PDO $pdo)
             }
 
         }
+    } catch (Exception $e) {
+        return ['success' => false, 'message' => 'Error: ' . $e->getMessage()];
     }
+     return null; 
 }
 
 function Login(PDO $pdo)
 {
-    if (isset($_SERVER['REQUEST_METHOD']) === 'POST') {
-        $email = $_POST['email'];
-        $password = $_POST['role'];
 
+    if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        $email = $_POST['email'];
+        $password = $_POST['password'];
         $sql = $pdo->prepare('SELECT id , name , email , password , role FROM users where email = :email');
         $sql->execute([
             ':email' => $email,
-        ]); 
-        $user= $sql->fetch();
+        ]);
+        $user = $sql->fetch();
 
-        if($user && password_verify($password, $user['password'])){
+        if ($user && password_verify($password, $user['password'])) {
             $_SESSION['user_id'] = $user['id'];
             $_SESSION['name'] = $user['name'];
             $_SESSION['email'] = $user['email'];
+            $_SESSION['role'] = $user['role'];      
             return [
-                'success' => true, 
+                'success' => true,
                 'message' => 'Login successful'
             ];
         }
         return ['success' => false, 'message' => 'Invalid username or password'];
     }
+     return null; 
 }
 
 
-function logout(){
-if (isset($_GET['action']) && $_GET['action'] === 'logout') {
-    session_destroy();
-    header('location: chi blassa');
-    exit() ; 
+function logout()
+{
+    if (isset($_GET['action']) && $_GET['action'] === 'logout') {
+        session_destroy();
+        header('location: chi blassa');
+        exit();
+    }
 }
-}    
